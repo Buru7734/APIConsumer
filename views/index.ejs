@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <style>
+      body {
+        background-color: powderblue;
+      }
+      h1 {
+        color: blue;
+      }
+      p {
+        color: red;
+      }
+    </style>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather</title>
+  </head>
+  <body>
+    <h1>Weather Page</h1>
+    <form action="/weather" method="post">
+      <label for="zip">Enter your Zip Code</label>
+
+      <input
+        type="text"
+        id="zip"
+        name="zip"
+        required
+        maxlength="5"
+        minlength="5"
+      />
+      <div>
+        <button type="submit" value="Get Weather">Get Weather</button>
+      </div>
+    </form>
+  </body>
+</html>
